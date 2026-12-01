@@ -155,8 +155,8 @@ export function calculateMetrics(
     ossos = 3.02 * Math.pow(400 * punhoM * joelhoM * Math.pow(alturaM, 2), 0.712);
   }
 
-  // Massa livre de gordura = peso total - massa gorda (conforme a fórmula de % gordura selecionada)
-  const mlg = peso - gordura;
+  // Massa livre de gordura = peso - massa gorda (conforme a fórmula de % gordura selecionada) - massa óssea, como na planilha do cliente
+  const mlg = (gordura > 0 && ossos > 0) ? peso - gordura - ossos : peso - gordura;
 
   // Fatores
   const fatorSexo = mappedAthlete?.gender === 'Feminino' ? 0 : 1;
