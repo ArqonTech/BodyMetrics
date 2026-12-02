@@ -185,9 +185,14 @@ export default function GroupSimplifiedReport() {
   const members: AthleteGroupViewModel['members'] = stateMembers ?? group?.members ?? [];
   const memberIdsKey = members.map(m => m.id).join(',');
 
-  const [selections, setSelections] = useLocalStorage(
+  const [storedSelections, setSelections] = useLocalStorage(
     '@BodyMetrics:simplifiedReportColumns',
     createDefaultSimplifiedReportSelections()
+  );
+  // Colunas novas não existem na seleção salva no navegador; completa com o padrão (ligadas)
+  const selections = useMemo(
+    () => ({ ...createDefaultSimplifiedReportSelections(), ...storedSelections }),
+    [storedSelections]
   );
 
   const [sortState, setSortState] = useLocalStorage<SortState | null>(
