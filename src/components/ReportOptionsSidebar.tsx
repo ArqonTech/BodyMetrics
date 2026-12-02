@@ -26,7 +26,7 @@ const SECTION_LABELS: Record<keyof ReportSelections, string> = {
 const SECTION_ITEMS: Record<keyof ReportSelections, { id: string; label: string }[]> = {
   composition: [
     { id: 'peso', label: 'Peso' }, { id: 'altura', label: 'Altura' },
-    { id: 'percentualGordura', label: '% Gordura' }, { id: 'sumDobras', label: 'Soma Dobras' },
+    { id: 'percentualGordura', label: '% Gordura' }, { id: 'sumDobras', label: '6 Dobras' },
     { id: 'gordura', label: 'Massa Gorda' }, { id: 'mlg', label: 'MLG' },
     { id: 'ossos', label: 'Massa Óssea' }, { id: 'massaMuscular', label: 'Massa Muscular' },
     { id: 'relacaoMusculoOsso', label: 'Rel. Músculo/Osso' },

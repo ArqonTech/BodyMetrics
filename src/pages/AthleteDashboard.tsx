@@ -552,7 +552,7 @@ export default function AthleteDashboard() {
                         />
                         <MetricCard
                           icon={<Activity size={24} />}
-                          title="SOMA DAS DOBRAS"
+                          title="6 DOBRAS"
                           value={formatNumber(currentMetrics.sumDobras)}
                           unit="mm"
                           trend={compareEval ? {
