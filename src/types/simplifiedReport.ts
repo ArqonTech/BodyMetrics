@@ -29,7 +29,7 @@ export const SIMPLIFIED_REPORT_COLUMNS: SimplifiedReportColumnMeta[] = [
   { key: 'idade', label: 'Idade', unit: 'anos', hasAverage: false },
   { key: 'altura', label: 'Altura', unit: 'cm', hasAverage: false },
   { key: 'peso', label: 'Peso', unit: 'kg', hasAverage: false },
-  { key: 'sumDobras', label: 'Soma das Dobras', unit: 'mm', hasAverage: true },
+  { key: 'sumDobras', label: '6 Dobras', unit: 'mm', hasAverage: true },
   { key: 'faulkner', label: '% Gordura (Faulkner)', unit: '%', hasAverage: true },
   { key: 'pollock', label: '% Gordura (Pollock)', unit: '%', hasAverage: true },
   { key: 'mediaFP', label: '% Média Pollock/Faulkner', unit: '%', hasAverage: true },
